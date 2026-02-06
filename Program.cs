@@ -1,2 +1,6 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿Person person = new Person ();
+{
+    person.FirstName = "John";
+    person.LastName = "Doe";
+}
+Console.WriteLine ($"This guy's name is { person . FirstName } { person . LastName }" );
